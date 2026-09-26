@@ -7,32 +7,37 @@ export const USER: User = {
   username: "Kaigan",
   gender: "male",
   pronouns: "he/him",
-  bio: "Creating with code. Small details matter.",
+  bio: "Small details matter.",
   flipSentences: [
-    "Frontend Developer",
+    "UI Programmer",
     "Coffee Monster",
-    "Game Enthusiast",
-    "Backend Explorer",
+    "Game Developer",
+    "Dungeon Crawler",
+    "Dog Dad",
+    "Tattoo Enthusiast",
   ],
   address: "Lund, Sweden",
-  phoneNumber: "KzQ2NzMwMzQwNDM0", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
-  email: "a2FpZ2FuLmNvZGVzQGdtYWlsLmNvbQ==", // base64 encoded
+  phoneNumber: "KzQ2NzMwMzQwNDM0",
+  email: "a2FpZ2FuLmNvZGVzQGdtYWlsLmNvbQ==",
   website: "https://kaigan-portfolio.vercel.app/",
-  jobTitle: "Game UI Developer Intern (at Avalanche Studios Group)",
+  jobTitle: "UI Programmer (at Avalanche Studios Group)",
   jobs: [
     {
-      title: "Game UI Developer Intern",
+      title: "UI Programmer",
       company: "Avalanche Studios Group",
       website: "https://avalanchestudios.com/",
     },
   ],
   about: `
-Hej 👋  
-I’m Nicholas – a frontend developer in the making and fullstack student who enjoys turning my ideas into usable interfaces.
+Hej 👋
 
-When I’m not deep in code, you’ll probably find me casting spells, gaming, headbanging, spending time with my dog and partner, exploring fantasy worlds filled with dragons, swords and magic – or recharging with a cup of Java ☕️ (pun intended).
+I’m Nicholas, a UI Programmer and fullstack developer.
 
-I'm always on the hunt for new challenges and opportunities to grow as a developer. Feel free to reach out if you want to connect or collaborate on something exciting!
+After finishing my studies and doing my internship at Avalanche Studios Group, I ended up staying there as a UI Programmer. Since then, I’ve been heavily focused on game development and getting deeper into the tech behind games.
+
+When I’m not deep in code, you’ll probably find me casting spells, gaming, headbanging, spending time with my dog and partner, exploring fantasy worlds filled with dragons, swords and magic - or recharging with a cup of Java ☕️ (pun intended).
+
+Learning something new is always exciting, so if you’re interested in working on cool projects or just talking tech and games, feel free to reach out!
   `,
   avatar: "/images/kaigan.svg",
   ogImage: "/og.png",
@@ -52,12 +57,10 @@ I'm always on the hunt for new challenges and opportunities to grow as a develop
     "tech",
     "game",
     "ui",
-    "developer",
-    "portfolio",
     "react",
     "lund",
     "sweden",
     "intern",
   ],
-  dateCreated: "2025-09-11", // YYYY-MM-DD
+  dateCreated: "2025-09-11",
 };

@@ -9,15 +9,15 @@ export const EXPERIENCES: Experience[] = [
     positions: [
       {
         id: "pos-1",
-        title: "Game UI Developer",
+        title: "UI Programmer",
         employmentPeriod: {
-          start: "2025-12",
+          start: "2026-06",
           end: "",
         },
-        employmentType: "Internship",
+        employmentType: "Full-time",
         icon: "code",
         description:
-          "Internship position as a UI Developer at Avalanche Studios Group, focusing on front-end development and user interface design within the gaming industry. Responsibilities include collaborating with design and development teams to create engaging and user-friendly interfaces for upcoming game titles.",
+          "Full-time position as a UI Programmer at Avalanche Studios Group, focusing on front-end development and user interface implementation within the gaming industry. Responsibilities include collaborating with design and development teams to build engaging and user-friendly interfaces for upcoming game titles.",
         skills: [
           "TypeScript",
           "React",
@@ -36,6 +36,40 @@ export const EXPERIENCES: Experience[] = [
     ],
     isCurrentEmployer: true,
   },
+  {
+    id: "work-2",
+    companyName: "Avalanche Studios Group",
+    companyLogo: "/icons/avalanche.png",
+    positions: [
+      {
+        id: "pos-2",
+        title: "UI Programmer",
+        employmentPeriod: {
+          start: "2025-12",
+          end: "2026-05",
+        },
+        employmentType: "Internship",
+        icon: "code",
+        description:
+          "Internship position as a UI Developer at Avalanche Studios Group, focusing on front-end development and user interface design within the gaming industry. Responsibilities include collaborating with design and development teams to create engaging and user-friendly interfaces for upcoming game titles.",
+        skills: [
+          "TypeScript",
+          "React",
+          "CSS",
+          "C++",
+          "JSON",
+          "Apex Engine",
+          "Coherent",
+          "Perforce",
+          "Jira",
+          "Confluence",
+          "Figma",
+        ],
+        isExpanded: false,
+      },
+    ],
+    isCurrentEmployer: false,
+  },
 
   // Education
   {
@@ -44,7 +78,7 @@ export const EXPERIENCES: Experience[] = [
     positions: [
       {
         id: "edu-1",
-        title: "Fullstack Developer",
+        title: "Fullstack Development",
         employmentPeriod: {
           start: "2024",
           end: "2026",
